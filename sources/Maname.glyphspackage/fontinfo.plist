@@ -3380,6 +3380,6 @@ zerowidthnonjoiner = uni200C;
 };
 UFOFormat = 3;
 };
-versionMajor = 1;
-versionMinor = 100;
+versionMajor = 2;
+versionMinor = 0;
 }
