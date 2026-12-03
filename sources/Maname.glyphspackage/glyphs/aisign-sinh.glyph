@@ -69,11 +69,12 @@ nodes = (
 );
 },
 {
-pos = (525,0);
+alignment = -1;
+pos = (512,0);
 ref = "esign-sinh";
 }
 );
-width = 1057;
+width = 1044;
 }
 );
 metricLeft = "=sinMatraE";

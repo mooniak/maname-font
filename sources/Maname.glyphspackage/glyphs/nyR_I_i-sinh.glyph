@@ -148,11 +148,12 @@ nodes = (
 );
 },
 {
-pos = (608,0);
+alignment = -1;
+pos = (573,0);
 ref = "dRIi-sinh";
 }
 );
-width = 1150;
+width = 1130;
 }
 );
 metricLeft = "nyRa-sinh";

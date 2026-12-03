@@ -29,11 +29,12 @@ nodes = (
 );
 },
 {
-pos = (126,0);
+alignment = -1;
+pos = (170,0);
 ref = "dd-sinh";
 }
 );
-width = 817;
+width = 861;
 }
 );
 metricLeft = "ga-sinh";

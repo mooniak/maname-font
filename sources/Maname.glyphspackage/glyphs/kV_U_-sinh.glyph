@@ -119,11 +119,12 @@ nodes = (
 );
 },
 {
-pos = (530,0);
+alignment = -1;
+pos = (529,0);
 ref = "vU-sinh";
 }
 );
-width = 1193;
+width = 1192;
 }
 );
 }

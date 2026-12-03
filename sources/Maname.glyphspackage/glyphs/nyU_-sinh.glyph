@@ -146,11 +146,12 @@ nodes = (
 );
 },
 {
-pos = (633,0);
+alignment = -1;
+pos = (628,0);
 ref = "dU-sinh";
 }
 );
-width = 1123;
+width = 1118;
 }
 );
 metricLeft = "nya-sinh";

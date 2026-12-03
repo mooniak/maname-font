@@ -108,11 +108,12 @@ nodes = (
 );
 },
 {
-pos = (495,0);
+alignment = -1;
+pos = (480,0);
 ref = "dRa-sinh";
 }
 );
-width = 972;
+width = 957;
 }
 );
 }

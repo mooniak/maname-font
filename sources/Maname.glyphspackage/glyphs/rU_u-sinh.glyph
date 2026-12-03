@@ -10,7 +10,8 @@ pos = (551,66);
 ref = "aaesign-sinh";
 },
 {
-pos = (-5,0);
+alignment = -1;
+pos = (0,0);
 ref = "ra-sinh";
 }
 );

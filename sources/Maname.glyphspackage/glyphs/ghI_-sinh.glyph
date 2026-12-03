@@ -11,7 +11,7 @@ ref = "gha-sinh";
 },
 {
 alignment = -1;
-pos = (446,17);
+pos = (460,17);
 ref = "isign-sinh.alt";
 scale = (1.043,1.043);
 }

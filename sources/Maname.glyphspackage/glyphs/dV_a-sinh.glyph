@@ -26,11 +26,12 @@ nodes = (
 );
 },
 {
-pos = (94,12);
+alignment = -1;
+pos = (93,12);
 ref = "va-sinh";
 }
 );
-width = 776;
+width = 775;
 }
 );
 metricRight = sinVa;

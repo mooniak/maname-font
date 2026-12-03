@@ -32,11 +32,12 @@ nodes = (
 );
 },
 {
-pos = (153,0);
+alignment = -1;
+pos = (169,0);
 ref = "jR-sinh";
 }
 );
-width = 883;
+width = 899;
 }
 );
 metricRight = sinJUu;

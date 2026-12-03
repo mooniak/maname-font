@@ -37,11 +37,12 @@ nodes = (
 );
 },
 {
-pos = (54,0);
+alignment = -1;
+pos = (59,0);
 ref = "pha-sinh";
 }
 );
-width = 754;
+width = 759;
 }
 );
 metricLeft = "sa-sinh";

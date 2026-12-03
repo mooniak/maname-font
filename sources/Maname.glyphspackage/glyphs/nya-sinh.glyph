@@ -160,11 +160,12 @@ nodes = (
 );
 },
 {
-pos = (668,0);
+alignment = -1;
+pos = (663,0);
 ref = "da-sinh";
 }
 );
-width = 1194;
+width = 1189;
 }
 );
 metricLeft = "ga-sinh";

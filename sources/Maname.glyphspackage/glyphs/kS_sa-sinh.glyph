@@ -129,7 +129,8 @@ nodes = (
 );
 },
 {
-pos = (551,0);
+alignment = -1;
+pos = (552,0);
 ref = "ssa-sinh";
 }
 );
@@ -483,7 +484,7 @@ width = 1463;
 };
 };
 };
-width = 1227;
+width = 1228;
 }
 );
 }

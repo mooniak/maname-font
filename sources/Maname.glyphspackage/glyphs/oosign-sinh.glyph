@@ -6,18 +6,22 @@ layers = (
 layerId = "51BB9282-3B82-4DF1-A67A-294D3E37D73A";
 shapes = (
 {
-pos = (854,0);
+alignment = -1;
+pos = (867,0);
 ref = "virama-sinh";
 },
 {
-pos = (723,-19);
+alignment = -1;
+pos = (736,-19);
 ref = "aasign-sinh";
 },
 {
+alignment = -1;
+pos = (0,0);
 ref = "esign-sinh";
 }
 );
-width = 1064;
+width = 1077;
 }
 );
 metricLeft = "ga-sinh";

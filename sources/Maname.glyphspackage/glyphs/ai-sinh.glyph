@@ -6,7 +6,7 @@ layerId = "51BB9282-3B82-4DF1-A67A-294D3E37D73A";
 shapes = (
 {
 alignment = -1;
-pos = (513,0);
+pos = (526,0);
 ref = "e-sinh";
 },
 {
@@ -15,7 +15,7 @@ pos = (0,-8);
 ref = "esign-sinh";
 }
 );
-width = 1240;
+width = 1253;
 }
 );
 metricLeft = sinMatraE;

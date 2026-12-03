@@ -32,11 +32,12 @@ nodes = (
 );
 },
 {
-pos = (101,0);
+alignment = -1;
+pos = (96,0);
 ref = "dU-sinh";
 }
 );
-width = 567;
+width = 562;
 }
 );
 metricLeft = sinNda;

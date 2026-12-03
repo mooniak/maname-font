@@ -32,11 +32,12 @@ nodes = (
 );
 },
 {
-pos = (153,0);
+alignment = -1;
+pos = (169,0);
 ref = "jRa-sinh";
 }
 );
-width = 884;
+width = 900;
 }
 );
 metricLeft = "nyja-sinh";

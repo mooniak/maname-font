@@ -100,11 +100,12 @@ nodes = (
 );
 },
 {
-pos = (476,0);
+alignment = -1;
+pos = (474,0);
 ref = "v-sinh";
 }
 );
-width = 1159;
+width = 1157;
 }
 );
 metricRight = sinVa;

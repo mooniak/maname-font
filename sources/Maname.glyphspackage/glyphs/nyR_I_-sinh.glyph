@@ -153,11 +153,12 @@ nodes = (
 );
 },
 {
-pos = (654,0);
+alignment = -1;
+pos = (619,0);
 ref = "dRI-sinh";
 }
 );
-width = 1162;
+width = 1127;
 }
 );
 metricLeft = "nyRa-sinh";

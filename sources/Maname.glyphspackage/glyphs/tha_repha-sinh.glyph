@@ -54,11 +54,12 @@ nodes = (
 );
 },
 {
-pos = (65,0);
+alignment = -1;
+pos = (76,0);
 ref = "tha-sinh";
 }
 );
-width = 729;
+width = 740;
 }
 );
 metricLeft = "tha-sinh";

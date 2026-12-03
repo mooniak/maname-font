@@ -5,14 +5,17 @@ layers = (
 layerId = "51BB9282-3B82-4DF1-A67A-294D3E37D73A";
 shapes = (
 {
+alignment = -1;
+pos = (0,0);
 ref = "da-sinh";
 },
 {
-pos = (386,74);
+alignment = -1;
+pos = (391,74);
 ref = "virama-sinh";
 }
 );
-width = 533;
+width = 538;
 }
 );
 metricLeft = "da-sinh";

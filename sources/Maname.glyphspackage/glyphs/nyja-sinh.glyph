@@ -38,11 +38,12 @@ nodes = (
 );
 },
 {
-pos = (119,0);
+alignment = -1;
+pos = (135,0);
 ref = "ja-sinh";
 }
 );
-width = 850;
+width = 866;
 }
 );
 metricLeft = sinNda;

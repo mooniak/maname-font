@@ -108,7 +108,8 @@ nodes = (
 );
 },
 {
-pos = (487,0);
+alignment = -1;
+pos = (476,0);
 ref = "thUu-sinh";
 }
 );

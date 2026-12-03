@@ -6,14 +6,16 @@ layerId = "51BB9282-3B82-4DF1-A67A-294D3E37D73A";
 shapes = (
 {
 alignment = -1;
+pos = (0,0);
 ref = "vocalicl-sinh";
 },
 {
-pos = (894,0);
+alignment = -1;
+pos = (870,0);
 ref = "vocalicllsign-sinh";
 }
 );
-width = 1333;
+width = 1309;
 }
 );
 metricLeft = "ga-sinh";

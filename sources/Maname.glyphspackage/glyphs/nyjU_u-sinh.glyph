@@ -31,11 +31,12 @@ nodes = (
 );
 },
 {
-pos = (110,0);
+alignment = -1;
+pos = (126,0);
 ref = "jUu-sinh";
 }
 );
-width = 825;
+width = 841;
 }
 );
 metricLeft = "nyja-sinh";

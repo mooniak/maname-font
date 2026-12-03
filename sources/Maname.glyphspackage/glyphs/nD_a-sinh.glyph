@@ -102,11 +102,12 @@ nodes = (
 );
 },
 {
-pos = (472,0);
+alignment = -1;
+pos = (467,0);
 ref = "da-sinh";
 }
 );
-width = 967;
+width = 962;
 }
 );
 }

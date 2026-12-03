@@ -101,11 +101,12 @@ nodes = (
 );
 },
 {
-pos = (466,0);
+alignment = -1;
+pos = (465,0);
 ref = "va-sinh";
 }
 );
-width = 1175;
+width = 1174;
 }
 );
 }

@@ -105,11 +105,12 @@ nodes = (
 );
 },
 {
-pos = (476,0);
+alignment = -1;
+pos = (441,0);
 ref = "dRI-sinh";
 }
 );
-width = 1010;
+width = 975;
 }
 );
 metricLeft = "ta-sinh";

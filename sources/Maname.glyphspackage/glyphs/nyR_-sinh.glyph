@@ -150,7 +150,8 @@ nodes = (
 );
 },
 {
-pos = (658,0);
+alignment = -1;
+pos = (643,0);
 ref = "dR-sinh";
 }
 );

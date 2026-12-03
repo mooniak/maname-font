@@ -5,11 +5,13 @@ layers = (
 layerId = "51BB9282-3B82-4DF1-A67A-294D3E37D73A";
 shapes = (
 {
+alignment = -1;
 pos = (6,0);
 ref = "cI-sinh";
 },
 {
-pos = (674,-27);
+alignment = -1;
+pos = (671,-27);
 ref = "rasign-sinh.medium";
 scale = (1.043,1.043);
 }

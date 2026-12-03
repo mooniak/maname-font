@@ -75,7 +75,8 @@ nodes = (
 );
 },
 {
-pos = (523,0);
+alignment = -1;
+pos = (518,0);
 ref = "da-sinh";
 },
 {
@@ -100,7 +101,7 @@ nodes = (
 );
 }
 );
-width = 1050;
+width = 1045;
 }
 );
 metricLeft = sinNnga;

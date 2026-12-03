@@ -37,11 +37,12 @@ nodes = (
 );
 },
 {
-pos = (137,0);
+alignment = -1;
+pos = (159,0);
 ref = "ddUu-sinh";
 }
 );
-width = 921;
+width = 926;
 }
 );
 metricLeft = "nndda-sinh";

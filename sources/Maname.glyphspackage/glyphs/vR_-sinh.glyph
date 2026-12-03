@@ -26,10 +26,12 @@ nodes = (
 );
 },
 {
+alignment = -1;
+pos = (-2,0);
 ref = "v-sinh";
 }
 );
-width = 675;
+width = 673;
 }
 );
 }
