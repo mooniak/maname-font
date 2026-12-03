@@ -33,7 +33,9 @@ nodes = (
 ref = "ya-sinh";
 }
 );
-width = 752;
+width = 757;
 }
 );
+metricLeft = "ya-sinh";
+metricRight = "ya-sinh";
 }

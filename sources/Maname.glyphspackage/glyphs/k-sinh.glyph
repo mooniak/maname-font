@@ -15,4 +15,6 @@ ref = "virama-sinh";
 width = 980;
 }
 );
+metricLeft = "ka-sinh";
+metricRight = "ka-sinh";
 }

@@ -1005,8 +1005,9 @@ width = 816;
 };
 };
 };
-width = 698;
+width = 700;
 }
 );
+metricRight = "sa-sinh";
 unicode = 3508;
 }

@@ -30,7 +30,9 @@ y = 890;
 }
 );
 };
-width = 910;
+width = 920;
 }
 );
+metricLeft = "sa-sinh";
+metricRight = "ga-sinh";
 }

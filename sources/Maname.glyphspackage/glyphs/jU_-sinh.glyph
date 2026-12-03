@@ -32,7 +32,9 @@ nodes = (
 ref = "ja-sinh";
 }
 );
-width = 732;
+width = 731;
 }
 );
+metricLeft = "ja-sinh";
+metricRight = "ja-sinh";
 }

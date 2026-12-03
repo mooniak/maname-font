@@ -32,5 +32,6 @@ ref = "mI-sinh";
 width = 742;
 }
 );
+metricLeft = "mRa-sinh";
 metricRight = sinMa;
 }

@@ -50,5 +50,6 @@ nodes = (
 width = 808;
 }
 );
+metricLeft = "ya-sinh";
 metricRight = sinYa;
 }

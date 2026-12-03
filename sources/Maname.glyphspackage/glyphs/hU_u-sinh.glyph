@@ -42,7 +42,9 @@ nodes = (
 ref = "ha-sinh";
 }
 );
-width = 854;
+width = 862;
 }
 );
+metricLeft = "ha-sinh";
+metricRight = "ha-sinh";
 }

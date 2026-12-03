@@ -625,8 +625,9 @@ width = 760;
 };
 };
 };
-width = 642;
+width = 659;
 }
 );
 metricLeft = sinVa;
+metricRight = "tta-sinh";
 }

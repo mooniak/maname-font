@@ -60,4 +60,6 @@ ref = "ttTtha-sinh";
 width = 860;
 }
 );
+metricLeft = "ttTtha-sinh";
+metricRight = "ttTtha-sinh";
 }

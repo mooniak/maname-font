@@ -57,7 +57,9 @@ nodes = (
 ref = "lla-sinh";
 }
 );
-width = 715;
+width = 720;
 }
 );
+metricLeft = "lla-sinh";
+metricRight = "lla-sinh";
 }

@@ -12,7 +12,9 @@ ref = "iisign-sinh";
 ref = "fa-sinh";
 }
 );
-width = 735;
+width = 785;
 }
 );
+metricLeft = "ya-sinh";
+metricRight = "ga-sinh";
 }

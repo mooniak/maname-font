@@ -15,4 +15,6 @@ ref = "uusign-sinh";
 width = 684;
 }
 );
+metricLeft = "tta-sinh";
+metricRight = "tta-sinh";
 }

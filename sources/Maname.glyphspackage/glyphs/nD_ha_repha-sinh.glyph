@@ -57,7 +57,9 @@ nodes = (
 ref = "nDha-sinh";
 }
 );
-width = 1174;
+width = 1199;
 }
 );
+metricLeft = "nDha-sinh";
+metricRight = "nDha-sinh";
 }

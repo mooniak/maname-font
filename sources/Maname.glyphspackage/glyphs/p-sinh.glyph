@@ -44,4 +44,6 @@ nodes = (
 width = 698;
 }
 );
+metricLeft = "pa-sinh";
+metricRight = "pa-sinh";
 }

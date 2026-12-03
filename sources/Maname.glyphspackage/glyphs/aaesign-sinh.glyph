@@ -3,7 +3,7 @@ category = Mark;
 glyphname = "aaesign-sinh";
 layers = (
 {
-layerId = "51BB9282-3B82-4DF1-A67A-294D3E37D73A";
+background = {
 shapes = (
 {
 closed = 1;
@@ -78,10 +78,13 @@ nodes = (
 );
 }
 );
-width = 404;
+};
+layerId = "51BB9282-3B82-4DF1-A67A-294D3E37D73A";
+width = 0;
 }
 );
 metricLeft = tt;
+metricRight = "da-sinh";
 script = sinhala;
 subCategory = Spacing;
 unicode = 3537;

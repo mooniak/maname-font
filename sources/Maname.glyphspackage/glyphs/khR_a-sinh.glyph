@@ -16,4 +16,6 @@ scale = (1.043,1.043);
 width = 743;
 }
 );
+metricLeft = "kha-sinh";
+metricRight = "kha-sinh";
 }

@@ -29,7 +29,9 @@ nodes = (
 ref = "ma-sinh";
 }
 );
-width = 720;
+width = 743;
 }
 );
+metricLeft = "ma-sinh";
+metricRight = "ma-sinh";
 }

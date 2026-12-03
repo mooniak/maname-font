@@ -42,7 +42,9 @@ nodes = (
 ref = "nna-sinh";
 }
 );
-width = 1052;
+width = 1054;
 }
 );
+metricLeft = "nna-sinh";
+metricRight = "nna-sinh";
 }

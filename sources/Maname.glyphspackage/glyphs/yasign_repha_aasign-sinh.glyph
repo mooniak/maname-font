@@ -16,7 +16,9 @@ pos = (727,25);
 ref = "repha-sinh";
 }
 );
-width = 989;
+width = 1011;
 }
 );
+metricLeft = "yasign_repha-sinh";
+metricRight = "yasign_repha-sinh";
 }

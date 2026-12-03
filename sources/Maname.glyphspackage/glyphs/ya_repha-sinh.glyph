@@ -13,7 +13,9 @@ ref = "repha-sinh.2";
 scale = (1.028,1.028);
 }
 );
-width = 757;
+width = 758;
 }
 );
+metricLeft = "ya-sinh";
+metricRight = "ya-sinh";
 }

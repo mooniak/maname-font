@@ -60,4 +60,6 @@ ref = "nDa-sinh";
 width = 967;
 }
 );
+metricLeft = "nDa-sinh";
+metricRight = "nDa-sinh";
 }

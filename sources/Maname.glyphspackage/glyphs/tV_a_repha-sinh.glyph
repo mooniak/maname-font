@@ -57,7 +57,9 @@ nodes = (
 ref = "tVa-sinh";
 }
 );
-width = 1119;
+width = 1175;
 }
 );
+metricLeft = "tVa-sinh";
+metricRight = "tVa-sinh";
 }

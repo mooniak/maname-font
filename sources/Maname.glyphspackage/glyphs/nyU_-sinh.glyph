@@ -150,7 +150,9 @@ pos = (633,0);
 ref = "dU-sinh";
 }
 );
-width = 1142;
+width = 1123;
 }
 );
+metricLeft = "nya-sinh";
+metricRight = "nya-sinh";
 }

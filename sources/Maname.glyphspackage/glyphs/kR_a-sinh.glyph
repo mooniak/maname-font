@@ -13,7 +13,9 @@ ref = "rasign-sinh.long";
 scale = (1.043,1.043);
 }
 );
-width = 980;
+width = 982;
 }
 );
+metricLeft = "ka-sinh";
+metricRight = "ka-sinh";
 }

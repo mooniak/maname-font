@@ -172,7 +172,9 @@ nodes = (
 );
 }
 );
-width = 849;
+width = 867;
 }
 );
+metricLeft = "shRa-sinh";
+metricRight = "shRa-sinh";
 }

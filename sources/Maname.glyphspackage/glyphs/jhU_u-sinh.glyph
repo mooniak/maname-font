@@ -13,7 +13,9 @@ ref = "uusign-sinh.alt";
 scale = (1.043,1.043);
 }
 );
-width = 1232;
+width = 1237;
 }
 );
+metricLeft = "jha-sinh";
+metricRight = "jha-sinh";
 }

@@ -89,6 +89,7 @@ nodes = (
 width = 786;
 }
 );
+metricLeft = "ya-sinh";
 metricRight = sinYa;
 unicode = 3526;
 }

@@ -17,4 +17,6 @@ scale = (1.043,1.043);
 width = 731;
 }
 );
+metricLeft = "ja-sinh";
+metricRight = "ja-sinh";
 }

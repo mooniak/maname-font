@@ -13,8 +13,9 @@ ref = "aesign-sinh";
 ref = "ra-sinh";
 }
 );
-width = 950;
+width = 958;
 }
 );
 metricLeft = "=sinRa";
+metricRight = "da-sinh";
 }

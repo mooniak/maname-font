@@ -57,7 +57,9 @@ nodes = (
 ref = "nyja-sinh";
 }
 );
-width = 819;
+width = 834;
 }
 );
+metricLeft = "nyja-sinh";
+metricRight = "nyja-sinh";
 }

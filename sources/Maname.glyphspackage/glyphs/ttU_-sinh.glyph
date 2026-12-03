@@ -32,7 +32,9 @@ nodes = (
 ref = "tta-sinh";
 }
 );
-width = 656;
+width = 684;
 }
 );
+metricLeft = "tta-sinh";
+metricRight = "tta-sinh";
 }

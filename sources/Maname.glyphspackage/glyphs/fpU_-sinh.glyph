@@ -32,7 +32,9 @@ nodes = (
 ref = "fpa-sinh";
 }
 );
-width = 736;
+width = 742;
 }
 );
+metricLeft = "fa-sinh";
+metricRight = "fa-sinh";
 }

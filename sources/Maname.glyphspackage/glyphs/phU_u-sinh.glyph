@@ -5,14 +5,17 @@ layers = (
 layerId = "51BB9282-3B82-4DF1-A67A-294D3E37D73A";
 shapes = (
 {
+pos = (10,0);
 ref = "pha-sinh";
 },
 {
-pos = (561,-48);
+pos = (571,-48);
 ref = "uusign-sinh";
 }
 );
-width = 689;
+width = 699;
 }
 );
+metricLeft = "pha-sinh";
+metricRight = "pha-sinh";
 }

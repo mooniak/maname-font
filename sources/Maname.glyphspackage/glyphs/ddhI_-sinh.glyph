@@ -39,7 +39,9 @@ nodes = (
 ref = "ddha-sinh";
 }
 );
-width = 752;
+width = 781;
 }
 );
+metricLeft = "sa-sinh";
+metricRight = "ddha-sinh";
 }

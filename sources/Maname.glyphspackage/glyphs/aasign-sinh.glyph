@@ -47,9 +47,10 @@ nodes = (
 );
 }
 );
-width = 335;
+width = 341;
 }
 );
+metricRight = "ga-sinh";
 script = sinhala;
 subCategory = Spacing;
 unicode = 3535;

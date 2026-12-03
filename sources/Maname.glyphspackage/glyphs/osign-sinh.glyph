@@ -14,9 +14,11 @@ ref = "aasign-sinh";
 ref = "esign-sinh";
 }
 );
-width = 1026;
+width = 1064;
 }
 );
+metricLeft = "ga-sinh";
+metricRight = "ga-sinh";
 script = sinhala;
 subCategory = Spacing;
 unicode = 3548;

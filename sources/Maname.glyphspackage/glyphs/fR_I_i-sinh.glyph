@@ -78,7 +78,9 @@ nodes = (
 );
 }
 );
-width = 735;
+width = 788;
 }
 );
+metricLeft = "fRa-sinh";
+metricRight = "fRa-sinh";
 }

@@ -49,7 +49,9 @@ y = 875;
 }
 );
 };
-width = 659;
+width = 705;
 }
 );
+metricLeft = "pa-sinh";
+metricRight = "ddha-sinh";
 }

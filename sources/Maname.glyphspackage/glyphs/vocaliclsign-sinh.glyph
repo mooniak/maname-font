@@ -83,9 +83,11 @@ nodes = (
 );
 }
 );
-width = 487;
+width = 492;
 }
 );
+metricLeft = "vocalicllsign-sinh";
+metricRight = "ga-sinh";
 script = sinhala;
 subCategory = Spacing;
 unicode = 3571;

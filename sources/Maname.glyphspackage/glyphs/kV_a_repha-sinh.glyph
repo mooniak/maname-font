@@ -60,4 +60,6 @@ ref = "kVa-sinh";
 width = 1161;
 }
 );
+metricLeft = "kVa-sinh";
+metricRight = "kVa-sinh";
 }

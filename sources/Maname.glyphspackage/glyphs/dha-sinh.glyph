@@ -84,8 +84,10 @@ nodes = (
 );
 }
 );
-width = 737;
+width = 742;
 }
 );
+metricLeft = "tta-sinh";
+metricRight = "tta-sinh";
 unicode = 3504;
 }

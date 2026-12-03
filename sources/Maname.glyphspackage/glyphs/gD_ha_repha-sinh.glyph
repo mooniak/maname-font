@@ -60,4 +60,6 @@ ref = "gDha-sinh";
 width = 1130;
 }
 );
+metricLeft = "gDha-sinh";
+metricRight = "gDha-sinh";
 }

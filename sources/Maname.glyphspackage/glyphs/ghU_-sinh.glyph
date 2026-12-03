@@ -33,7 +33,9 @@ nodes = (
 ref = "gha-sinh";
 }
 );
-width = 760;
+width = 786;
 }
 );
+metricLeft = "gha-sinh";
+metricRight = "gha-sinh";
 }

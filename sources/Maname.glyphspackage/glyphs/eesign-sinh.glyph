@@ -6,16 +6,19 @@ layers = (
 layerId = "51BB9282-3B82-4DF1-A67A-294D3E37D73A";
 shapes = (
 {
-pos = (740,0);
+pos = (753,0);
 ref = "virama-sinh";
 },
 {
+pos = (13,0);
 ref = "esign-sinh";
 }
 );
-width = 910;
+width = 934;
 }
 );
+metricLeft = "ga-sinh";
+metricRight = "esign-sinh";
 script = sinhala;
 subCategory = Spacing;
 unicode = 3546;

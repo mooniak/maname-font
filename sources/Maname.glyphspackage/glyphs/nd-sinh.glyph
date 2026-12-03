@@ -44,4 +44,6 @@ nodes = (
 width = 633;
 }
 );
+metricLeft = "nda-sinh";
+metricRight = "nda-sinh";
 }

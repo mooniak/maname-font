@@ -16,4 +16,6 @@ scale = (1.043,1.043);
 width = 980;
 }
 );
+metricLeft = "kRa-sinh";
+metricRight = "kRa-sinh";
 }

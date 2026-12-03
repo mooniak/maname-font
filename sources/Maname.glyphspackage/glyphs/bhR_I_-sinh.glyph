@@ -16,4 +16,6 @@ scale = (1.043,1.043);
 width = 910;
 }
 );
+metricLeft = "bhRa-sinh";
+metricRight = "bhRa-sinh";
 }

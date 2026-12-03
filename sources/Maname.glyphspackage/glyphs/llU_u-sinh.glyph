@@ -12,7 +12,9 @@ pos = (747,0);
 ref = "aaesign-sinh";
 }
 );
-width = 1151;
+width = 1184;
 }
 );
+metricLeft = "sa-sinh";
+metricRight = "ddha-sinh";
 }

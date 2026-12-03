@@ -115,7 +115,9 @@ nodes = (
 );
 }
 );
-width = 852;
+width = 865;
 }
 );
+metricLeft = "ga-sinh";
+metricRight = "da-sinh";
 }

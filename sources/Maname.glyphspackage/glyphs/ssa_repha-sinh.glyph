@@ -57,7 +57,9 @@ nodes = (
 ref = "ssa-sinh";
 }
 );
-width = 671;
+width = 700;
 }
 );
+metricLeft = "ssa-sinh";
+metricRight = "ssa-sinh";
 }

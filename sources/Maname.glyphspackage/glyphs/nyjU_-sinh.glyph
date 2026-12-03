@@ -39,5 +39,6 @@ ref = "jU-sinh";
 width = 862;
 }
 );
+metricLeft = "nyja-sinh";
 metricRight = sinJUu;
 }

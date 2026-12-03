@@ -100,8 +100,9 @@ nodes = (
 );
 }
 );
-width = 508;
+width = 487;
 }
 );
 metricLeft = sinDa;
+metricRight = "da-sinh";
 }

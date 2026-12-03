@@ -32,7 +32,9 @@ nodes = (
 ref = "ca-sinh";
 }
 );
-width = 698;
+width = 743;
 }
 );
+metricLeft = "ca-sinh";
+metricRight = "ca-sinh";
 }

@@ -8,12 +8,14 @@ shapes = (
 ref = "mba-sinh";
 },
 {
-pos = (696,-22);
+pos = (676,-22);
 ref = "uusign-sinh.alt";
 scale = (1.043,1.043);
 }
 );
-width = 801;
+width = 784;
 }
 );
+metricLeft = "mba-sinh";
+metricRight = "mba-sinh";
 }

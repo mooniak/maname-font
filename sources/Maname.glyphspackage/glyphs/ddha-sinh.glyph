@@ -135,6 +135,7 @@ nodes = (
 width = 781;
 }
 );
+metricLeft = "sa-sinh";
 metricRight = "=sinTta";
 unicode = 3498;
 }

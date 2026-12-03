@@ -13,8 +13,10 @@ pos = (894,0);
 ref = "vocalicllsign-sinh";
 }
 );
-width = 1399;
+width = 1333;
 }
 );
+metricLeft = "ga-sinh";
+metricRight = "da-sinh";
 unicode = 3472;
 }

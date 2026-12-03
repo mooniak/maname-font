@@ -103,8 +103,9 @@ nodes = (
 );
 }
 );
-width = 757;
+width = 758;
 }
 );
+metricRight = "sa-sinh";
 unicode = 3514;
 }

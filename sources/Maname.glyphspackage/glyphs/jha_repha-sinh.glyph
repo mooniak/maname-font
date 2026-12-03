@@ -8,11 +8,13 @@ shapes = (
 ref = "jha-sinh";
 },
 {
-pos = (1101,120);
+pos = (1178,140);
 ref = "repha-sinh";
 }
 );
-width = 1232;
+width = 1254;
 }
 );
+metricLeft = "jha-sinh";
+metricRight = "jha-sinh";
 }

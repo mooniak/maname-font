@@ -21,4 +21,6 @@ scale = (1.043,1.043);
 width = 799;
 }
 );
+metricLeft = "sRa-sinh";
+metricRight = "sRa-sinh";
 }

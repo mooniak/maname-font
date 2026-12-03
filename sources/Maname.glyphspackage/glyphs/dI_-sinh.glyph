@@ -5,15 +5,18 @@ layers = (
 layerId = "51BB9282-3B82-4DF1-A67A-294D3E37D73A";
 shapes = (
 {
+pos = (5,0);
 ref = "da-sinh";
 },
 {
-pos = (259,12);
+pos = (264,12);
 ref = "isign-sinh.alt3";
 scale = (1.043,1.043);
 }
 );
-width = 526;
+width = 531;
 }
 );
+metricLeft = "pa-sinh";
+metricRight = "da-sinh";
 }

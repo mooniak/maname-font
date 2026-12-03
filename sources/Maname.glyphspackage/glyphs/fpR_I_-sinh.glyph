@@ -29,7 +29,9 @@ nodes = (
 ref = "fpI-sinh";
 }
 );
-width = 714;
+width = 742;
 }
 );
+metricLeft = "fRa-sinh";
+metricRight = "fRa-sinh";
 }

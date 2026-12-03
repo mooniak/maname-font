@@ -5,15 +5,18 @@ layers = (
 layerId = "51BB9282-3B82-4DF1-A67A-294D3E37D73A";
 shapes = (
 {
+pos = (5,0);
 ref = "shI-sinh";
 },
 {
-pos = (797,-34);
+pos = (802,-34);
 ref = "rasign-sinh.long";
 scale = (1.043,1.043);
 }
 );
-width = 868;
+width = 865;
 }
 );
+metricLeft = "shRa-sinh";
+metricRight = "shRa-sinh";
 }

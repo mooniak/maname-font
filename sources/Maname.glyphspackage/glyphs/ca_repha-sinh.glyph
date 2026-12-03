@@ -15,4 +15,6 @@ ref = "repha-sinh";
 width = 743;
 }
 );
+metricLeft = "ca-sinh";
+metricRight = "ca-sinh";
 }

@@ -13,8 +13,9 @@ ref = "isign-sinh.alt2";
 scale = (1.043,1.043);
 }
 );
-width = 910;
+width = 909;
 }
 );
 metricLeft = sinBha;
+metricRight = "ga-sinh";
 }

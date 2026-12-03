@@ -60,4 +60,6 @@ ref = "kSsa-sinh";
 width = 1227;
 }
 );
+metricLeft = "kSsa-sinh";
+metricRight = "kSsa-sinh";
 }

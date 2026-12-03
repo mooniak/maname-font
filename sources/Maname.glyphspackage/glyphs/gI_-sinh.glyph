@@ -555,7 +555,9 @@ width = 970;
 };
 };
 };
-width = 826;
+width = 851;
 }
 );
+metricLeft = "ga-sinh";
+metricRight = "ga-sinh";
 }

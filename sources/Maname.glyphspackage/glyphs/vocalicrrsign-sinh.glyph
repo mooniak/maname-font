@@ -13,9 +13,11 @@ pos = (362,0);
 ref = "vocalicrsign-sinh";
 }
 );
-width = 724;
+width = 736;
 }
 );
+metricLeft = "vocalicrsign-sinh";
+metricRight = "ga-sinh";
 script = sinhala;
 subCategory = Spacing;
 unicode = 3570;

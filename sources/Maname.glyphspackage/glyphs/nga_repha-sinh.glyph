@@ -12,7 +12,9 @@ pos = (730,142);
 ref = "repha-sinh";
 }
 );
-width = 737;
+width = 746;
 }
 );
+metricLeft = "nga-sinh";
+metricRight = "nga-sinh";
 }

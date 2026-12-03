@@ -16,4 +16,5 @@ width = 682;
 }
 );
 metricLeft = sinVa;
+metricRight = "va-sinh";
 }

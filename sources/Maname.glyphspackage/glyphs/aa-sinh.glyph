@@ -12,8 +12,10 @@ pos = (620,0);
 ref = "aasign-sinh";
 }
 );
-width = 955;
+width = 961;
 }
 );
+metricLeft = "pa-sinh";
+metricRight = "ga-sinh";
 unicode = 3462;
 }

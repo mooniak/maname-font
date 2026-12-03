@@ -50,6 +50,7 @@ ref = "dda-sinh";
 width = 921;
 }
 );
+metricLeft = "ga-sinh";
 metricRight = sinDda;
 unicode = 3500;
 }
