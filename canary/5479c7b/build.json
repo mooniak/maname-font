@@ -1,0 +1,114 @@
+{
+  "id": "maname",
+  "family": "Maname",
+  "scripts": [
+    "Sinh",
+    "Latn"
+  ],
+  "version": "2.000",
+  "channel": "canary",
+  "commit": "5479c7b136fbde07b921140a2f361d4184ddcf63",
+  "commit_short": "5479c7b",
+  "ref_name": "dev",
+  "repository": "mooniak/maname-font",
+  "run_url": "https://github.com/mooniak/maname-font/actions/runs/47300526423",
+  "actor": "pathumego",
+  "generated_at": "2026-12-04T08:48:31Z",
+  "qa": {
+    "profile": "mooniak",
+    "verdict": "fail",
+    "pass_rate": 75,
+    "counts": {
+      "FAIL": 1,
+      "WARN": 15,
+      "SKIP": 47,
+      "INFO": 11,
+      "PASS": 83
+    },
+    "total_checks": 157
+  },
+  "stage": {
+    "n": 10,
+    "name": "Long tail and polish",
+    "cumulative": 110,
+    "total": 110,
+    "gate_met": true,
+    "kernel_checkable_complete": true,
+    "kernel_complete": null,
+    "unverified_kernel_entries": [
+      "classic-conjuncts",
+      "conjunct-i-forms",
+      "ksha",
+      "rakaransaya",
+      "repaya",
+      "yansaya"
+    ]
+  },
+  "files": [
+    {
+      "path": "fonts/otf/ManameCANARY-Regular.otf",
+      "format": "otf",
+      "bytes": 161232,
+      "sha256": "4050f95c6b9228e819eabe92dff96d0c8043d591350afad32730506df730963b",
+      "style": "Regular",
+      "kind": "static"
+    },
+    {
+      "path": "fonts/ttf/ManameCANARY-Regular.ttf",
+      "format": "ttf",
+      "bytes": 493928,
+      "sha256": "f77d9367a40b1cfdcb596c74e777c5510cbdfd1d7fd044680083cedb31ade6f6",
+      "style": "Regular",
+      "kind": "static"
+    },
+    {
+      "path": "fonts/webfonts/ManameCANARY-Regular.woff2",
+      "format": "woff2",
+      "bytes": 153616,
+      "sha256": "a2b06c6d327c5c3b3be6f5354b62f3de93be00c32a592bc58fed79b97872e182",
+      "style": "Regular",
+      "kind": "static"
+    }
+  ],
+  "proof_gate": {
+    "stage": 10,
+    "gated": true,
+    "shown": [
+      "classical-texts",
+      "conjuncts",
+      "devanagari-pangram",
+      "display-strings",
+      "indo-arabic-numerals",
+      "kern-pairs",
+      "libreoffice-ui-strings",
+      "marks",
+      "mixed-script",
+      "multiscript",
+      "numerals",
+      "ot-features",
+      "pali-and-sanskrit-words",
+      "prose",
+      "punctuation",
+      "rakar",
+      "shape-groups",
+      "signs-combinations",
+      "sinhala-alphabet",
+      "sinhala-pangram",
+      "spacing_strings",
+      "structured-texts",
+      "tamil-pangram",
+      "test-texts-stages",
+      "latin-alphabet",
+      "latin-numerals",
+      "latin-pangram",
+      "latin-kern-pairs",
+      "latin-prose",
+      "latin-waterfall"
+    ],
+    "withheld": [],
+    "missing_for_next": [],
+    "scripts": [
+      "Latin"
+    ]
+  }
+}
