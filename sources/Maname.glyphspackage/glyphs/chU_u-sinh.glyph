@@ -42,7 +42,7 @@ nodes = (
 ref = "cha-sinh";
 }
 );
-width = 700;
+width = 705;
 }
 );
 metricLeft = "cha-sinh";

@@ -19,6 +19,5 @@ scale = (1.043,1.043);
 width = 628;
 }
 );
-metricLeft = sinNda;
-metricRight = "=sinDa";
+metricLeft = "nda-sinh";
 }

@@ -18,6 +18,5 @@ ref = "uusign-sinh";
 width = 743;
 }
 );
-metricLeft = sinMa;
-metricRight = sinMa;
+metricLeft = "ma-sinh";
 }

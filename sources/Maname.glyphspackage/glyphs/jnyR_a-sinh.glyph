@@ -66,7 +66,7 @@ nodes = (
 },
 {
 alignment = -1;
-pos = (534,0);
+pos = (529,0);
 ref = "dRa-sinh";
 },
 {
@@ -100,5 +100,4 @@ nodes = (
 width = 1012;
 }
 );
-metricRight = sinDRa;
 }

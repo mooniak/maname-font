@@ -13,7 +13,7 @@ ref = "iisign-sinh.alt";
 scale = (1.043,1.043);
 }
 );
-width = 1227;
+width = 1228;
 }
 );
 metricLeft = "kSsa-sinh";

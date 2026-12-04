@@ -30,7 +30,8 @@ nodes = (
 );
 },
 {
-pos = (142,0);
+alignment = -1;
+pos = (141,0);
 ref = "vIi-sinh";
 }
 );

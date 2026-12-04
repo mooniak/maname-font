@@ -16,7 +16,7 @@ ref = "rasign-sinh.medium";
 scale = (1.043,1.043);
 }
 );
-width = 760;
+width = 704;
 }
 );
 metricLeft = "ba-sinh";

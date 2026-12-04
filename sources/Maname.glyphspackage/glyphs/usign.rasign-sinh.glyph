@@ -80,5 +80,4 @@ nodes = (
 width = 350;
 }
 );
-metricLeft = tt;
 }

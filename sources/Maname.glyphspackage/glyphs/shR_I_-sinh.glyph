@@ -6,17 +6,17 @@ layerId = "51BB9282-3B82-4DF1-A67A-294D3E37D73A";
 shapes = (
 {
 alignment = -1;
-pos = (5,0);
+pos = (0,0);
 ref = "shI-sinh";
 },
 {
 alignment = -1;
-pos = (798,-34);
+pos = (793,-34);
 ref = "rasign-sinh.long";
 scale = (1.043,1.043);
 }
 );
-width = 865;
+width = 860;
 }
 );
 metricLeft = "shRa-sinh";

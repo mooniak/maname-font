@@ -37,9 +37,9 @@ pos = (169,0);
 ref = "jRa-sinh";
 }
 );
-width = 900;
+width = 907;
 }
 );
 metricLeft = "nyja-sinh";
-metricRight = sinJUu;
+metricRight = "jUu-sinh";
 }

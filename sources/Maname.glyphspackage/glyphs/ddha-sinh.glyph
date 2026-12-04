@@ -136,6 +136,6 @@ width = 781;
 }
 );
 metricLeft = "sa-sinh";
-metricRight = "=sinTta";
+metricRight = "=tta-sinh";
 unicode = 3498;
 }

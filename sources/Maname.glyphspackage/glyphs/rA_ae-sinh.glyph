@@ -74,5 +74,5 @@ nodes = (
 width = 939;
 }
 );
-metricLeft = "=sinRa";
+metricLeft = "=ra-sinh";
 }

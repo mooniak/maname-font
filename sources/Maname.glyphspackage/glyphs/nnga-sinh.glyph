@@ -47,6 +47,6 @@ width = 970;
 }
 );
 metricLeft = "ga-sinh";
-metricRight = sinGa;
+metricRight = "ga-sinh";
 unicode = 3487;
 }

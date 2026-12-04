@@ -46,6 +46,6 @@ ref = "tta-sinh";
 width = 684;
 }
 );
-metricLeft = sinTta;
-metricRight = sinTta;
+metricLeft = "tta-sinh";
+metricRight = "tta-sinh";
 }

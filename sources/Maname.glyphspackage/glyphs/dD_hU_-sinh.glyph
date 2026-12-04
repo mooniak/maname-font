@@ -35,5 +35,5 @@ ref = "dDha-sinh";
 width = 893;
 }
 );
-metricLeft = sinDDha;
+metricLeft = "dDha-sinh";
 }

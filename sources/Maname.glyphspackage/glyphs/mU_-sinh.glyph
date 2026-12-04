@@ -40,6 +40,5 @@ ref = "ma-sinh";
 width = 733;
 }
 );
-metricLeft = sinMa;
-metricRight = sinMa;
+metricLeft = "ma-sinh";
 }

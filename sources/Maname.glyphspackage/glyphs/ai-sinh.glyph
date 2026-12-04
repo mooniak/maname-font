@@ -18,7 +18,6 @@ ref = "esign-sinh";
 width = 1253;
 }
 );
-metricLeft = sinMatraE;
-metricRight = sinE;
+metricLeft = "esign-sinh";
 unicode = 3475;
 }

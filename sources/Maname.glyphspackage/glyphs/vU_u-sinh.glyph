@@ -15,9 +15,8 @@ pos = (550,-48);
 ref = "uusign-sinh";
 }
 );
-width = 681;
+width = 682;
 }
 );
-metricLeft = sinVa;
 metricRight = "va-sinh";
 }

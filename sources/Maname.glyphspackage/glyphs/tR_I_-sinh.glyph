@@ -36,7 +36,7 @@ nodes = (
 ref = "tRa-sinh";
 }
 );
-width = 906;
+width = 910;
 }
 );
 metricLeft = "tRa-sinh";

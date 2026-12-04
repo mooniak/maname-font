@@ -109,11 +109,11 @@ nodes = (
 },
 {
 alignment = -1;
-pos = (482,0);
+pos = (471,0);
 ref = "thIi-sinh";
 }
 );
-width = 1151;
+width = 1129;
 }
 );
 metricLeft = "ta-sinh";

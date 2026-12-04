@@ -11,14 +11,14 @@ ref = "ka-sinh";
 },
 {
 alignment = -1;
-pos = (381,-11);
+pos = (380,-11);
 ref = "isign-sinh.alt1";
 scale = (1.043,1.043);
 }
 );
-width = 968;
+width = 958;
 }
 );
-metricLeft = sinKa;
+metricLeft = "ka-sinh";
 metricRight = "ga-sinh";
 }

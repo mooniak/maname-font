@@ -42,7 +42,7 @@ pos = (59,0);
 ref = "pha-sinh";
 }
 );
-width = 759;
+width = 754;
 }
 );
 metricLeft = "sa-sinh";

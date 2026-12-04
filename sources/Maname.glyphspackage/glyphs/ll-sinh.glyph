@@ -15,7 +15,7 @@ pos = (551,93);
 ref = "virama-sinh";
 }
 );
-width = 705;
+width = 726;
 }
 );
 metricLeft = "lla-sinh";

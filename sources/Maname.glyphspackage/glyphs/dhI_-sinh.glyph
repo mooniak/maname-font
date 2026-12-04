@@ -111,6 +111,5 @@ nodes = (
 width = 724;
 }
 );
-metricLeft = sinDha;
-metricRight = sinDha;
+metricLeft = "dha-sinh";
 }

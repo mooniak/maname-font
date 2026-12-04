@@ -15,6 +15,5 @@ ref = "virama-sinh";
 width = 786;
 }
 );
-metricLeft = sinFa;
-metricRight = sinFa;
+metricLeft = "fa-sinh";
 }

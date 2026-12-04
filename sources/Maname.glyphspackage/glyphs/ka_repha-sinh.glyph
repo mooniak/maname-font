@@ -11,11 +11,11 @@ ref = "ka-sinh";
 },
 {
 alignment = -1;
-pos = (885,11);
+pos = (884,11);
 ref = "repha-sinh";
 }
 );
-width = 959;
+width = 958;
 }
 );
 metricLeft = "ka-sinh";

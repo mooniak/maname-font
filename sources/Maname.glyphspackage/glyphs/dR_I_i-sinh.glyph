@@ -6,19 +6,18 @@ layerId = "51BB9282-3B82-4DF1-A67A-294D3E37D73A";
 shapes = (
 {
 alignment = -1;
-pos = (20,0);
+pos = (0,0);
 ref = "dRa-sinh";
 },
 {
 alignment = -1;
-pos = (342,20);
+pos = (327,20);
 ref = "iisign-sinh.alt3";
 scale = (1.043,1.043);
 }
 );
-width = 512;
+width = 497;
 }
 );
 metricLeft = "pa-sinh";
-metricRight = sinDa;
 }

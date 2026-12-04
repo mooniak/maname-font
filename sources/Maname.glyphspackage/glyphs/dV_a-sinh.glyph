@@ -31,8 +31,8 @@ pos = (93,12);
 ref = "va-sinh";
 }
 );
-width = 775;
+width = 776;
 }
 );
-metricRight = sinVa;
+metricRight = "va-sinh";
 }

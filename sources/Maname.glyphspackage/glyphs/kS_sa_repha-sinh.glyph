@@ -57,7 +57,7 @@ nodes = (
 ref = "kSsa-sinh";
 }
 );
-width = 1227;
+width = 1228;
 }
 );
 metricLeft = "kSsa-sinh";

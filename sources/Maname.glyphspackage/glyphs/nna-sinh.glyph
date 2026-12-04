@@ -815,10 +815,10 @@ width = 1253;
 };
 };
 };
-width = 1075;
+width = 1074;
 }
 );
 metricLeft = "ta-sinh";
-metricRight = sinGa;
+metricRight = "ga-sinh";
 unicode = 3499;
 }

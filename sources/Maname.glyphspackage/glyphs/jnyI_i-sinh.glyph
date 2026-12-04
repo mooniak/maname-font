@@ -13,9 +13,8 @@ ref = "iisign-sinh.alt3";
 scale = (1.043,1.043);
 }
 );
-width = 1050;
+width = 1049;
 }
 );
-metricLeft = sinNnga;
-metricRight = sinDa;
+metricRight = "da-sinh";
 }

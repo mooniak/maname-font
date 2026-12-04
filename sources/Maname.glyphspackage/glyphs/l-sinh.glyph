@@ -18,6 +18,5 @@ ref = "virama-sinh";
 width = 740;
 }
 );
-metricLeft = "la-sinhala";
-metricRight = "la-sinhala";
+metricLeft = "la-sinh";
 }

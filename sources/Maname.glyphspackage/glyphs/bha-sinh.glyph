@@ -134,10 +134,10 @@ nodes = (
 );
 }
 );
-width = 910;
+width = 909;
 }
 );
 metricLeft = "sa-sinh";
-metricRight = sinGa;
+metricRight = "ga-sinh";
 unicode = 3511;
 }

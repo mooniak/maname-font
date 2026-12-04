@@ -42,7 +42,7 @@ nodes = (
 ref = "ya-sinh";
 }
 );
-width = 757;
+width = 758;
 }
 );
 metricLeft = "ya-sinh";

@@ -90,6 +90,6 @@ nodes = (
 width = 672;
 }
 );
-metricLeft = sinTta;
-metricRight = sinTta;
+metricLeft = "tta-sinh";
+metricRight = "tta-sinh";
 }

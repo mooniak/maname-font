@@ -147,5 +147,5 @@ width = 767;
 }
 );
 metricLeft = "sa-sinh";
-metricRight = sinDda;
+metricRight = "dda-sinh";
 }

@@ -103,6 +103,5 @@ nodes = (
 width = 487;
 }
 );
-metricLeft = sinDa;
 metricRight = "da-sinh";
 }

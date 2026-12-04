@@ -13,7 +13,7 @@ ref = "uusign-sinh.alt";
 scale = (1.043,1.043);
 }
 );
-width = 737;
+width = 742;
 }
 );
 metricLeft = "dha-sinh";

@@ -6,12 +6,12 @@ layerId = "51BB9282-3B82-4DF1-A67A-294D3E37D73A";
 shapes = (
 {
 alignment = -1;
-pos = (2,0);
+pos = (0,0);
 ref = "nya-sinh";
 },
 {
 alignment = -1;
-pos = (874,12);
+pos = (872,12);
 ref = "isign-sinh.alt3";
 scale = (1.043,1.043);
 }

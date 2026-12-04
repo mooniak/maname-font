@@ -35,6 +35,6 @@ ref = "yasign-sinh";
 width = 638;
 }
 );
-metricLeft = sinYUu.post;
-metricRight = sinYUu.post;
+metricLeft = "yasign_uusign-sinh";
+metricRight = "yasign_uusign-sinh";
 }

@@ -41,7 +41,7 @@ nodes = (
 );
 }
 );
-width = 698;
+width = 700;
 }
 );
 metricLeft = "pa-sinh";

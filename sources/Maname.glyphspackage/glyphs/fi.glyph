@@ -97,7 +97,7 @@ nodes = (
 );
 }
 );
-width = 639;
+width = 638;
 }
 );
 metricRight = i;

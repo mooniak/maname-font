@@ -27,7 +27,7 @@ nodes = (
 },
 {
 alignment = -1;
-pos = (-2,0);
+pos = (-1,0);
 ref = "v-sinh";
 }
 );

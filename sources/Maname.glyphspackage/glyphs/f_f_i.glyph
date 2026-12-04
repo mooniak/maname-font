@@ -43,7 +43,7 @@ nodes = (
 ref = f_f;
 }
 );
-width = 990;
+width = 989;
 }
 );
 metricLeft = f;

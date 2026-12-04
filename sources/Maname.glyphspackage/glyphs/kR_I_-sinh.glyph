@@ -11,12 +11,12 @@ ref = "kI-sinh";
 },
 {
 alignment = -1;
-pos = (898,-21);
+pos = (897,-21);
 ref = "rasign-sinh.long";
 scale = (1.043,1.043);
 }
 );
-width = 971;
+width = 960;
 }
 );
 metricLeft = "kRa-sinh";

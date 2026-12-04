@@ -44,7 +44,7 @@ pos = (0,0);
 ref = "ha-sinh";
 }
 );
-width = 862;
+width = 877;
 }
 );
 metricLeft = "ha-sinh";

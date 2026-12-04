@@ -17,7 +17,7 @@ ref = "u-sinh";
 width = 1076;
 }
 );
-metricLeft = sinU;
+metricLeft = "u-sinh";
 metricRight = t;
 unicode = 3468;
 }

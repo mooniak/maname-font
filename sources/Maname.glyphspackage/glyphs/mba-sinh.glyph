@@ -137,6 +137,5 @@ width = 784;
 }
 );
 metricLeft = "o-sinh";
-metricRight = sinMa;
 unicode = 3513;
 }

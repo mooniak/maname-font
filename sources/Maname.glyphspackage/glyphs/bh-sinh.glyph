@@ -12,9 +12,9 @@ ref = "virama-sinh";
 ref = "bha-sinh";
 }
 );
-width = 910;
+width = 909;
 }
 );
-metricLeft = sinBha;
+metricLeft = "bha-sinh";
 metricRight = "bha-sinh";
 }

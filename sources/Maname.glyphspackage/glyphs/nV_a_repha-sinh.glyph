@@ -57,7 +57,7 @@ nodes = (
 ref = "nVa-sinh";
 }
 );
-width = 1166;
+width = 1165;
 }
 );
 metricLeft = "nVa-sinh";

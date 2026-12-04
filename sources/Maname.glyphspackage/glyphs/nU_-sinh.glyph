@@ -38,5 +38,4 @@ width = 928;
 }
 );
 metricLeft = "na-sinh";
-metricRight = sinNa;
 }

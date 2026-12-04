@@ -16,7 +16,7 @@ ref = "uusign-sinh.alt";
 scale = (1.043,1.043);
 }
 );
-width = 1242;
+width = 1259;
 }
 );
 metricLeft = "jha-sinh";

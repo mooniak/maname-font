@@ -11,11 +11,11 @@ ref = "ka-sinh";
 },
 {
 alignment = -1;
-pos = (755,58);
+pos = (754,58);
 ref = "virama-sinh";
 }
 );
-width = 975;
+width = 958;
 }
 );
 metricLeft = "ka-sinh";

@@ -44,7 +44,6 @@ width = 818;
 width = 1212;
 }
 );
-metricLeft = sinO;
-metricRight = sinMatraLs;
+metricLeft = "o-sinh";
 unicode = 3478;
 }

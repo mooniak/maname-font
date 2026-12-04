@@ -43,7 +43,7 @@ nodes = (
 );
 }
 );
-width = 628;
+width = 662;
 }
 );
 metricLeft = "nda-sinh";

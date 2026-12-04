@@ -60,6 +60,5 @@ ref = "yasign-sinh";
 width = 597;
 }
 );
-metricLeft = sinYUu.post;
-metricRight = sinYa.post;
+metricLeft = "yasign_uusign-sinh";
 }

@@ -202,6 +202,5 @@ width = 1254;
 }
 );
 metricLeft = "ta-sinh";
-metricRight = sinDha;
 unicode = 3491;
 }

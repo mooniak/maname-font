@@ -158,9 +158,9 @@ nodes = (
 );
 }
 );
-width = 931;
+width = 930;
 }
 );
-metricLeft = sinBha;
-metricRight = sinBha;
+metricLeft = "bha-sinh";
+metricRight = "bha-sinh";
 }

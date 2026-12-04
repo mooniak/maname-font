@@ -150,6 +150,6 @@ nodes = (
 width = 1010;
 }
 );
-metricLeft = sinBha;
-metricRight = sinBha;
+metricLeft = "bha-sinh";
+metricRight = "bha-sinh";
 }

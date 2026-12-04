@@ -16,7 +16,7 @@ ref = "rasign-sinh.short";
 scale = (1.043,1.043);
 }
 );
-width = 785;
+width = 799;
 }
 );
 metricLeft = "gha-sinh";

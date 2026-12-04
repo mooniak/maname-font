@@ -41,9 +41,9 @@ pos = (0,0);
 ref = "lla-sinh";
 }
 );
-width = 736;
+width = 720;
 }
 );
-metricLeft = sinLla;
+metricLeft = "lla-sinh";
 metricRight = "a-sinh";
 }

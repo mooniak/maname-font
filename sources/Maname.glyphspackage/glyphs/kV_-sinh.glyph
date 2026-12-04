@@ -120,12 +120,11 @@ nodes = (
 },
 {
 alignment = -1;
-pos = (504,0);
+pos = (505,0);
 ref = "v-sinh";
 }
 );
 width = 1178;
 }
 );
-metricLeft = sinKa;
 }

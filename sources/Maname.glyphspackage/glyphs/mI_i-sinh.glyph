@@ -130,6 +130,5 @@ nodes = (
 width = 659;
 }
 );
-metricLeft = sinMa;
 metricRight = "o-sinh";
 }

@@ -6,16 +6,16 @@ layerId = "51BB9282-3B82-4DF1-A67A-294D3E37D73A";
 shapes = (
 {
 alignment = -1;
-pos = (15,0);
+pos = (10,0);
 ref = "pha-sinh";
 },
 {
 alignment = -1;
-pos = (571,-48);
+pos = (566,-48);
 ref = "uusign-sinh";
 }
 );
-width = 704;
+width = 705;
 }
 );
 metricLeft = "pha-sinh";

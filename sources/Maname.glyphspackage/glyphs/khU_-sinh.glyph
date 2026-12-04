@@ -34,7 +34,7 @@ pos = (0,0);
 ref = "kha-sinh";
 }
 );
-width = 743;
+width = 717;
 }
 );
 metricLeft = "kha-sinh";

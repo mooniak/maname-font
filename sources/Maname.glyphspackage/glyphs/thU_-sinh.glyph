@@ -15,9 +15,9 @@ pos = (563,11);
 ref = "usign-sinh";
 }
 );
-width = 663;
+width = 664;
 }
 );
-metricLeft = sinTha;
-metricRight = sinTha;
+metricLeft = "tha-sinh";
+metricRight = "tha-sinh";
 }

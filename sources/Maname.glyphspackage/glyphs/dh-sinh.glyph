@@ -234,6 +234,5 @@ width = 852;
 width = 715;
 }
 );
-metricLeft = sinDha;
-metricRight = sinDha;
+metricLeft = "dha-sinh";
 }

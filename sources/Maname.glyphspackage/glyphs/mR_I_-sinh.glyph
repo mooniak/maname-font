@@ -35,5 +35,4 @@ width = 725;
 }
 );
 metricLeft = "mRa-sinh";
-metricRight = sinMa;
 }

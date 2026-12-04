@@ -77,8 +77,6 @@ ref = "esign-sinh";
 width = 1044;
 }
 );
-metricLeft = "=sinMatraE";
-metricRight = "=sinMatraE";
 script = sinhala;
 subCategory = Spacing;
 unicode = 3547;

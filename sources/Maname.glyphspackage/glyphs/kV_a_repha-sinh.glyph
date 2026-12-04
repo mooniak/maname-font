@@ -57,7 +57,7 @@ nodes = (
 ref = "kVa-sinh";
 }
 );
-width = 1161;
+width = 1160;
 }
 );
 metricLeft = "kVa-sinh";

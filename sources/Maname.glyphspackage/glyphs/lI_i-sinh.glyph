@@ -59,6 +59,5 @@ ref = "la-sinh";
 width = 745;
 }
 );
-metricLeft = "la-sinhala";
-metricRight = "la-sinhala";
+metricLeft = "la-sinh";
 }

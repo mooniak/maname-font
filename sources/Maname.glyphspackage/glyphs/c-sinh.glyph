@@ -48,6 +48,6 @@ ref = "ca-sinh";
 width = 743;
 }
 );
-metricLeft = sinCa;
-metricRight = sinCa;
+metricLeft = "ca-sinh";
+metricRight = "ca-sinh";
 }

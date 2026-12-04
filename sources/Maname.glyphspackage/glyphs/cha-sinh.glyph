@@ -128,7 +128,7 @@ nodes = (
 width = 705;
 }
 );
-metricLeft = sinPa;
+metricLeft = "pa-sinh";
 metricRight = "ddha-sinh";
 unicode = 3489;
 }

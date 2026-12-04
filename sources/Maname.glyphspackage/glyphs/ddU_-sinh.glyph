@@ -34,7 +34,7 @@ pos = (0,0);
 ref = "dda-sinh";
 }
 );
-width = 784;
+width = 767;
 }
 );
 metricLeft = "dda-sinh";

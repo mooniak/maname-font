@@ -18,6 +18,5 @@ scale = (1.043,1.043);
 width = 681;
 }
 );
-metricLeft = sinPa;
-metricRight = sinPa;
+metricLeft = "pa-sinh";
 }
